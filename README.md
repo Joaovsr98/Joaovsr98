@@ -20,8 +20,8 @@ Busco oportunidades de estágio ou desenvolvimento júnior em software.
 
 | Projeto | Descrição | Acesso |
 | --- | --- | --- |
-| **VN Bueno — Site principal** | Portal principal da marca VN Bueno. | [Site](https://vnbueno.com.br) |
 | **Elo Brasil Solidário** | Projeto integrador do UNASP com MVP completo para conectar doadores a instituições sociais. Inclui campanhas, intenção de doação sem login, painel por instituição e ranking de empresas. Angular 20, Node.js e MySQL, com deploy no Railway. | [Repositório](https://github.com/Joaovsr98/elosolidario) · [Demo](https://elo.vnbueno.com.br) |
+| **VN Bueno — Site principal** | Portal principal da marca VN Bueno. | [Site](https://vnbueno.com.br) |
 | **dranatairismarques.com.br** | Site profissional apresentado no portfólio. | [Site](https://dranatairismarques.com.br) |
 | **Bueno's House** | Sistema de gestão para restaurantes, com arquitetura modular e tecnologias Spring Boot, Angular e MySQL, conforme a documentação do projeto. | [Aplicação](https://bueno-s-house.vercel.app) |
 | **Doce Gestão Financeira** | Plataforma de gestão financeira pessoal, com fluxo de onboarding e integração com Supabase e banco de dados. | [Aplicação](https://dgfinanceira.vnbueno.com.br) |
