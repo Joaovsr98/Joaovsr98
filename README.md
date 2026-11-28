@@ -16,6 +16,19 @@ Minha trajetória combina aprendizado acadêmico e prática no desenvolvimento d
 
 Busco oportunidades de estágio ou desenvolvimento júnior em software.
 
+## Projetos selecionados
+
+| Projeto | Descrição | Acesso |
+| --- | --- | --- |
+| **VN Bueno — Site principal** | Portal principal da marca VN Bueno. | [Site](https://vnbueno.com.br) |
+| **Elo Brasil Solidário** | Projeto integrador do UNASP com MVP completo para conectar doadores a instituições sociais. Inclui campanhas, intenção de doação sem login, painel por instituição e ranking de empresas. Angular 20, Node.js e MySQL, com deploy no Railway. | [Repositório](https://github.com/Joaovsr98/elosolidario) · [Demo](https://elo.vnbueno.com.br) |
+| **dranatairismarques.com.br** | Site profissional apresentado no portfólio. | [Site](https://dranatairismarques.com.br) |
+| **Bueno's House** | Sistema de gestão para restaurantes, com arquitetura modular e tecnologias Spring Boot, Angular e MySQL, conforme a documentação do projeto. | [Aplicação](https://bueno-s-house.vercel.app) |
+| **Doce Gestão Financeira** | Plataforma de gestão financeira pessoal, com fluxo de onboarding e integração com Supabase e banco de dados. | [Aplicação](https://dgfinanceira.vnbueno.com.br) |
+| **VN Bueno Digital** | Plataforma institucional e portfólio de soluções digitais. | [Site](https://digital.vnbueno.com.br) |
+
+Projetos em evolução. Parte do código-fonte é mantida em repositórios privados por razões comerciais e de propriedade intelectual.
+
 ## Tecnologias e ferramentas
 
 **Backend e dados**
@@ -46,19 +59,6 @@ Busco oportunidades de estágio ou desenvolvimento júnior em software.
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-26365B?style=flat-square&logo=cloudflare)
 ![CI](https://img.shields.io/badge/Integra%C3%A7%C3%A3o%20cont%C3%ADnua-26365B?style=flat-square)
 ![Testes](https://img.shields.io/badge/Testes%20automatizados-26365B?style=flat-square)
-
-## Projetos selecionados
-
-| Projeto | Descrição | Acesso |
-| --- | --- | --- |
-| **VN Bueno — Site principal** | Portal principal da marca VN Bueno. | [Site](https://vnbueno.com.br) |
-| **dranatairismarques.com.br** | Site profissional apresentado no portfólio. | [Site](https://dranatairismarques.com.br) |
-| **Elo Brasil Solidário** | Projeto integrador acadêmico de conexão entre instituições sociais e doadores de bens materiais. | [Repositório](https://github.com/Joaovsr98/elosolidario) · [Aplicação](https://elo.vnbueno.com.br) |
-| **Bueno's House** | Sistema de gestão para restaurantes, com arquitetura modular e tecnologias Spring Boot, Angular e MySQL, conforme a documentação do projeto. | [Aplicação](https://bueno-s-house.vercel.app) |
-| **Doce Gestão Financeira** | Plataforma de gestão financeira pessoal, com fluxo de onboarding e integração com Supabase e banco de dados. | [Aplicação](https://dgfinanceira.vnbueno.com.br) |
-| **VN Bueno Digital** | Plataforma institucional e portfólio de soluções digitais. | [Site](https://digital.vnbueno.com.br) |
-
-Projetos em evolução. Parte do código-fonte é mantida em repositórios privados por razões comerciais e de propriedade intelectual.
 
 ## Áreas de desenvolvimento
 
